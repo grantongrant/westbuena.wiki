@@ -75,7 +75,7 @@
 | price | NUMERIC(6,2) | not null |
 | sales_tax | NUMERIC(6,2) | not null |
 | total | NUMERIC(6,2) | not null |
-| delivered | BOOLEAN | not null, default="False"|
+| delivered | BOOLEAN | not null, default=False|
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
 
