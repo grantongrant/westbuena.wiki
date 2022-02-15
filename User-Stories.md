@@ -38,7 +38,18 @@ As a logged-in account holder, I would like to...
 
 ## Search
 
+* Create: As any user, I would like to input keywords to search the site for products.
+* Read: As any user, I would like to view the search results
+
+## Search Filter
+
+* Create: As any user, I would like to refine my exploration of the site through filters (category filter and search filters)
+* Read: As any user, I would like to view the results of this filter.
+
 ## Account Settings
 
-Update: As an account holder, I would like to update my account information - name; address; payment information
+As a logged-in account holder, I would like to...
+
+* Update: update my account information - name; address; payment information
+* Delete: delete any account information - addresses; payment information
 
