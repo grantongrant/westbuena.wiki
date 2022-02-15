@@ -18,7 +18,7 @@
 | user_id            | INTEGER   | not null, foreign key |
 | full_name      | STRING(30)| not null |
 | address_line1  | STRING(100) | not null |
-| address_line1  | STRING(50) | not null |
+| address_line2  | STRING(50) | not null |
 | city           | STRING(50) | not null |
 | state          | STRING(20) | not null |
 | zip            | INTEGER    | not null |
