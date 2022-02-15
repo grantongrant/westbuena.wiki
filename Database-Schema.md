@@ -6,6 +6,7 @@
 | id             | INTEGER   | primary key, not null |
 | full_name      | STRING(30)| not null |
 | email          | STRING(255)| not null, unique|
+| password | STRING(100) | not null |
 | hashed_password | STRING(1000) | not null |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
