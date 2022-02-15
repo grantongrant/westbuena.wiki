@@ -14,16 +14,16 @@ Users can create an account, log in, or log in as demo user.
 
 ## Users
 
-- `GET /users/:user_id`: returns the user's account page
-- `GET /users/:user_id/orders`: returns a list of a user's orders
-- `GET /users/:user_id/shoppingcart`: returns a user's shopping car
+- `GET /users/:user_id` : returns the user's account page
+- `GET /users/:user_id/orders` : returns a list of a user's orders
+- `GET /users/:user_id/shoppingcart` : returns a user's shopping cart
 
 ## Products
 * `GET /products` : returns all product listings
-* `GET /products/:product_id` : returns details about a single product listing
+* `GET /products/:cart_items_id` : returns details about a single product listing
 
 ## Shopping Cart
-* `POST /shoppingcart`: Adds an item to a user's cart
-* `PUT /cart_items/:item_id` Updates an item in a user's cart
-* `DELETE /cart_items/:item_id` Removes an item from a user's cart 
+* `POST /shoppingcart` : adds a product to a user's shopping cart
+* `PUT /shoppingcart/:cart_items_id` : updates a product in a user's shopping cart
+* `DELETE /shoppingcart/:cart_items_id` Removes an item from a user's cart 
 
