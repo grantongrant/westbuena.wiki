@@ -5,7 +5,7 @@
 
 As a logged-in account holder, I would like to...
 
-# Shopping cart
+# Shopping Cart
 * Create: add products to my shopping cart.
 * Read: view products in my shopping cart.
 * Update: update the quantity of products in my shopping cart.
