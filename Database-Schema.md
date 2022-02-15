@@ -65,28 +65,19 @@
 * `user_id` references `users`
 * `product_id` references `products`
 
-## `orders`
-| Column Name    | Data Type | Details               |
-|----------------|-----------|-----------------------|
-| id             | INTEGER   | primary key, not null |
-| user_id        | INTEGER   | not null, foreign key |
-| created_at      | TIMESTAMP      | not null              |
-| updated_at      | TIMESTAMP      | not null              |
-
-* `user_id` references `users`
-
 ## `order_details`
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | INTEGER   | primary key, not null |
-| order_id       | INTEGER   | not null, foreign key |
+| user_id | INTEGER | not null, foreign key
 | product_id      | INTEGER   | not null, foreign key |
 | quantity | INTEGER | not null |
 | price | NUMERIC(6,2) | not null |
 | sales_tax | NUMERIC(6,2) | not null |
 | total | NUMERIC(6,2) | not null |
+| delivered | BOOLEAN | not null, default="False"|
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
 
-* `order_id` references `orders`
+* `user_id` references `users`
 * `product_id` references `products`
