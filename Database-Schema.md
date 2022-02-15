@@ -4,11 +4,8 @@
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | INTEGER   | primary key, not null |
-| username       | VARCHAR(30)| not null, unique|
-| email          | VARCHAR(255)| not null, unique|
-| hashed_password | VARBINARY | not null |
-| profile_picture_url | TEXT |                       |
-| bio | VARCHAR(2000) |  |
-| rating | INTEGER | default = 0 |
+| full_name       | STRING(30)| not null, unique|
+| email          | STRING(255)| not null, unique|
+| hashed_password | STRING(1000) | not null |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
