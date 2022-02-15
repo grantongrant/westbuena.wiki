@@ -3,15 +3,17 @@
 * Create: As a new user, I would like to create an account so that I can add products to my shopping cart.
 * Read: As an account holder, I would like to log in to the site in order to shop, to add products to my shopping cart, and to track my orders. 
 
+# Shopping Cart
 As a logged-in account holder, I would like to...
 
-# Shopping Cart
 * Create: add products to my shopping cart.
 * Read: view products in my shopping cart.
 * Update: update the quantity of products in my shopping cart.
 * Delete: delete products from my shopping cart.
 
 # Track Orders
+As a logged-in account holder, I would like to...
+
 * Create: create a record of my order upon checkout.
 * Read: view the details of each order.
 * Update: return an item from an order.
@@ -20,8 +22,19 @@ As a logged-in account holder, I would like to...
 # Upcoming Features
 
 ## Favorites
+As a logged-in account holder, I would like to...
+
+* Create: add products to a list of favorite products.
+* Read: view a list of favorite products.
+* Update / Delete: remove a product from my list of favorite products.
 
 ## Save For Later
+As a logged-in account holder, I would like to...
+
+* Create: add products from the shopping cart to 'Save For Later', products that I am not yet ready to add to my shopping cart.
+* Read : view a list of 'Save For Later' products.
+* Update: move a product or collection of products from 'Save For Later' back to my shopping cart.
+* Delete: remove a product or collection of products from 'Save For Later'.
 
 ## Search
 
