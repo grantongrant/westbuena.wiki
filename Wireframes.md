@@ -1,4 +1,4 @@
-Note: If the contents of this page do not load, please navigate to the table of contents on your right and click "Wireframes." It should then load.
+Note: If the contents of this page do not load, please navigate to the table of contents on your right and click "Wireframes."
 
 ## Splash Page
  - Inspiration, with on-going edits
