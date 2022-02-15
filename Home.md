@@ -6,4 +6,6 @@ Welcome to the West Buena wiki!
 
 # [Database Schema](https://github.com/grantongrant/westbuena/wiki/Database-Schema)
 
+# [Wireframes](https://github.com/grantongrant/westbuena/wiki/Wireframes)
+
 # [API Routes](https://github.com/grantongrant/westbuena/wiki/API-Routes)
