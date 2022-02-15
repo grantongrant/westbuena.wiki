@@ -14,6 +14,7 @@
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | INTEGER   | primary key, not null |
+| user_id            | INTEGER   | not null, foreign key |
 | full_name      | STRING(30)| not null |
 | address_line1  | STRING(100) | not null |
 | address_line1  | STRING(50) | not null |
@@ -22,5 +23,15 @@
 | zip            | INTEGER    | not null |
 | default_shipping  | BOOLEAN | not null |
 | default_billing  | BOOLEAN | not null |
+| created_at      | TIMESTAMP      | not null              |
+| updated_at      | TIMESTAMP      | not null              |
+
+## `cart_items`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | INTEGER   | primary key, not null |
+| user_id        | INTEGER   | not null, foreign key |
+| product_id          | INTEGER| not null, foreign key|
+| quantity | INTEGER | not null |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
