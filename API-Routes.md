@@ -4,10 +4,16 @@ This route renders the landing page of the site. Users, regardless of account st
 
 - `GET /`
 
-## Auth/Users
+## Authentication
 Users can create an account, log in, or log in as demo user.
 
 - `GET /signup`
 - `POST /signup`
 - `GET /login`
 - `POST /login`
+
+## Users
+
+- `GET /users/:user_id`: returns the user's account page
+- `GET /users/:user_id/orders`: returns a list of a user's orders
+- `GET /users/:user_id/cart`: returns a user's shopping car
