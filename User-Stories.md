@@ -13,6 +13,8 @@ As a logged-in account holder, I would like to...
 * Update: update the quantity of products in my shopping cart.
 * Delete: delete products from my shopping cart.
 
+  - As a logged-out account holder, or as a user without an account, I would like to be prompted to sign in or to create an account if I try to add to my shopping cart.
+
 # Track Orders
 As a logged-in account holder, I would like to...
 
