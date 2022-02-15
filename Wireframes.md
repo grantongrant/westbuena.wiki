@@ -14,3 +14,8 @@ Note: If the contents of this page do not load, please navigate to the table of 
  - Inspiration, with on-going edits
 
 ![Order History](https://docs.google.com/drawings/d/e/2PACX-1vTtNd9lPkTYQ7hVg03xAxrwhdS8X5ytUWFQrp888uLmm2h18qtvecCTSRDKX9e2kfL1tzc6RhVCj7B_/pub?w=1310&h=1550)
+
+## Order Details
+ - Inspiration, with on-going edits
+
+![Order Details](https://docs.google.com/drawings/d/e/2PACX-1vRf-PTHsofPyIY3R8UVdOa6IfOZHMrM19YyWNy_dOMTXQQfOsIkqSekYqBW2GW6qP077-RZnewL7vc1/pub?w=1310&h=1550)
