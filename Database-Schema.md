@@ -62,6 +62,9 @@
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
 
+* `user_id` references `users`
+* `product_id` references `products`
+
 ## `orders`
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
@@ -69,6 +72,8 @@
 | user_id        | INTEGER   | not null, foreign key |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
+
+* `user_id` references `users`
 
 ## `order_details`
 | Column Name    | Data Type | Details               |
@@ -82,3 +87,6 @@
 | total | NUMERIC(6,2) | not null |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
+
+* `order_id` references `orders`
+* `product_id` references `products`
