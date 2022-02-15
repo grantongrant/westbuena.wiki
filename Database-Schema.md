@@ -1,4 +1,4 @@
-![Database Schema](https://dbdiagram.io/embed/620af80c85022f4ee59359c4)
+![Database Schema](https://docs.google.com/drawings/d/e/2PACX-1vS8hqAEqyzU4QRcxVoYVVyKQokcjEEDUNTK5XPvC1VjAOwDSV2tCX8Fxrbk4sWMbx7wYS-75FAMrZ-m/pub?w=1305&h=696)
 
 ## `users`
 | Column Name    | Data Type | Details               |
