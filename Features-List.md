@@ -36,5 +36,5 @@ Account holders can...
 * Update their account information.
 * Delete any of their account information, and also delete their account.
 
-### SEARCH
+### Search
 * All users can search for any products.
