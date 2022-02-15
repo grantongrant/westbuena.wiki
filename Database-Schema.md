@@ -26,6 +26,27 @@
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
 
+## `products`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | INTEGER   | primary key, not null |
+| name             | STRING(100)   | not null, unique |
+| category_id    | INTEGER | not null, foreign key |
+| attributes     | STRING(255) | not null |
+| original_price  | NUMERIC(6,2) | not null |
+| discount        | INTEGER  | not null |
+| final_price     | NUMERIC(6,2) | not null |
+| image_url1 | STRING(500) | not null |
+| image_url2 | STRING(500) | not null |
+| created_at      | TIMESTAMP      | not null              |
+| updated_at      | TIMESTAMP      | not null              |
+
+## `categories`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | INTEGER   | primary key, not null |
+| name             | STRING(100)   | not null, unique |
+
 ## `cart_items`
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
@@ -44,17 +65,15 @@
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
 
-## `products`
+## `order_details`
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | INTEGER   | primary key, not null |
-| name             | STRING(100)   | not null, unique |
-| category_id    | INTEGER | not null, foreign key |
-| attributes     | STRING(255) | not null |
-| original_price  | NUMERIC(6,2) | not null |
-| discount        | INTEGER  | not null |
-| final_price     | NUMERIC(6,2) | not null |
-| image_url1 | STRING(500) | not null |
-| image_url2 | STRING(500) | not null |
+| order_id       | INTEGER   | not null, foreign key |
+| product_id      | INTEGER   | not null, foreign key |
+| quantity | INTEGER | not null |
+| price | NUMERIC(6,2) | not null |
+| sales_tax | NUMERIC(6,2) | not null |
+| total | NUMERIC(6,2) | not null |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
