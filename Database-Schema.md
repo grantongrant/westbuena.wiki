@@ -4,8 +4,23 @@
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | INTEGER   | primary key, not null |
-| full_name       | STRING(30)| not null, unique|
+| full_name      | STRING(30)| not null, unique|
 | email          | STRING(255)| not null, unique|
 | hashed_password | STRING(1000) | not null |
+| created_at      | TIMESTAMP      | not null              |
+| updated_at      | TIMESTAMP      | not null              |
+
+## `address_book`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | INTEGER   | primary key, not null |
+| full_name      | STRING(30)| not null |
+| address_line1  | STRING(100) | not null |
+| address_line1  | STRING(50) | not null |
+| city           | STRING(50) | not null |
+| state          | STRING(20) | not null |
+| zip            | INTEGER    | not null |
+| default_shipping  | BOOLEAN | not null |
+| default_billing  | BOOLEAN | not null |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
