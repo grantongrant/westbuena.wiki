@@ -22,10 +22,12 @@
 | city           | STRING(50) | not null |
 | state          | STRING(20) | not null |
 | zip            | INTEGER    | not null |
-| default_shipping  | BOOLEAN | not null |
-| default_billing  | BOOLEAN | not null |
+| default_shipping  | BOOLEAN | not null, default=False |
+| default_billing  | BOOLEAN | not null, default=False |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
+
+* `user_id` references `users`
 
 ## `products`
 | Column Name    | Data Type | Details               |
@@ -35,12 +37,14 @@
 | category_id    | INTEGER | not null, foreign key |
 | attributes     | STRING(255) | not null |
 | original_price  | NUMERIC(6,2) | not null |
-| discount        | INTEGER  | not null |
+| discount        | INTEGER  | not null, default=0 |
 | final_price     | NUMERIC(6,2) | not null |
 | image_url1 | STRING(500) | not null |
 | image_url2 | STRING(500) | not null |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
+
+* `category_id` references `categories`
 
 ## `categories`
 | Column Name    | Data Type | Details               |
