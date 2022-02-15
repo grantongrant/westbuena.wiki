@@ -35,3 +35,26 @@
 | quantity | INTEGER | not null |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
+
+## `orders`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | INTEGER   | primary key, not null |
+| user_id        | INTEGER   | not null, foreign key |
+| created_at      | TIMESTAMP      | not null              |
+| updated_at      | TIMESTAMP      | not null              |
+
+## `products`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | INTEGER   | primary key, not null |
+| name             | STRING(100)   | not null, unique |
+| category_id    | INTEGER | not null, foreign key |
+| attributes     | STRING(255) | not null |
+| original_price  | NUMERIC(6,2) | not null |
+| discount        | INTEGER  | not null |
+| final_price     | NUMERIC(6,2) | not null |
+| image_url1 | STRING(500) | not null |
+| image_url2 | STRING(500) | not null |
+| created_at      | TIMESTAMP      | not null              |
+| updated_at      | TIMESTAMP      | not null              |
