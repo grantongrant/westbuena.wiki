@@ -1,7 +1,13 @@
 # Users
 
 * Create: As a new user, I would like to create an account so that I can add products to my shopping cart.
-* Read: As an account holder, I would like to log in to the site in order to shop, to add products to my shopping cart, and to track my orders. 
+ - If I input incorrect information, or forget to input information, I would like to be notified in order to correct my information.
+* Read: As an account holder, I would like to log in to the site in order to shop, to add products to my shopping cart, and to track my orders.
+ - If I input incorrect information, or forget to input information, I would like to be notified in order to correct my information.
+
+
+
+ 
 
 # Shopping Cart
 As a logged-in account holder, I would like to...
