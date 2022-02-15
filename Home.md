@@ -1,4 +1,4 @@
-Welcome to the west buena wiki!
+Welcome to the West Buena wiki!
 
 # [User Stories](https://github.com/grantongrant/westbuena/wiki/User-Stories)
 
