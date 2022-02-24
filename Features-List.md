@@ -14,6 +14,9 @@ Account holders can...
 * Update their order by returning an item.
 * Delete their order by canceling the order.
 
+## Search
+* All users can search for products.
+
 ## Upcoming Features
 
 ### Favorites
@@ -35,6 +38,3 @@ Account holders can...
 * View their account details from an accounts page.
 * Update their account information.
 * Delete any of their account information, and also delete their account.
-
-### Search
-* All users can search for any products.
