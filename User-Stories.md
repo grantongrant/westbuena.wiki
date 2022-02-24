@@ -23,6 +23,11 @@ As a logged-in account holder, I would like to...
 * Update: return an item from an order.
 * Delete: cancel an order.
 
+# Search
+
+* Create: As any user, I would like to input keywords to search the site for products.
+* Read: As any user, I would like to view the search results
+
 # Upcoming Features
 
 ## Favorites
@@ -39,11 +44,6 @@ As a logged-in account holder, I would like to...
 * Read : view a list of 'Save For Later' products.
 * Update: move a product or collection of products from 'Save For Later' back to my shopping cart.
 * Delete: remove a product or collection of products from 'Save For Later'.
-
-## Search
-
-* Create: As any user, I would like to input keywords to search the site for products.
-* Read: As any user, I would like to view the search results
 
 ## Search Filter
 
