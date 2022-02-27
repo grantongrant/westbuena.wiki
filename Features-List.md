@@ -14,16 +14,16 @@ Account holders can...
 * Update their order by returning an item.
 * Delete their order by canceling the order.
 
-## Search
-* All users can search for products.
-
-## Upcoming Features
-
-### Favorites
+## Favorites
 Account holders can...
 * Create a list of their favorite products.
 * View their favorite list.
 * Remove products from their favorite list.
+
+## Search
+* All users can search for products.
+
+## Upcoming Features
 
 ### Save For Later
 Account holders can...
