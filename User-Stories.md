@@ -23,19 +23,23 @@ As a logged-in account holder, I would like to...
 * Update: return an item from an order.
 * Delete: cancel an order.
 
+  - As a logged-out account holder, or as a user without an account, I would like to be prompted to sign in or to create an account if I try to access Track Order.
+
+# Favorites
+As a logged-in account holder, I would like to...
+
+* Create: add products to a list of favorite products.
+* Read: view a list of favorite products.
+* Update / Delete: remove a product from my list of favorite products.
+
+  - As a logged-out account holder, or as a user without an account, I would like to be prompted to sign in or to create an account if I try to add a product to my Favorites.
+
 # Search
 
 * Create: As any user, I would like to input keywords to search the site for products.
 * Read: As any user, I would like to view the search results
 
 # Upcoming Features
-
-## Favorites
-As a logged-in account holder, I would like to...
-
-* Create: add products to a list of favorite products.
-* Read: view a list of favorite products.
-* Update / Delete: remove a product from my list of favorite products.
 
 ## Save For Later
 As a logged-in account holder, I would like to...
