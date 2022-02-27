@@ -1,4 +1,4 @@
-![Database Schema](https://westbuena.s3.us-east-2.amazonaws.com/westbuena-database.png)
+![Database Schema](https://westbuena.s3.us-east-2.amazonaws.com/wbdatabase.png)
 
 ## `users`
 | Column Name    | Data Type | Details               |
@@ -50,7 +50,7 @@
 |----------------|-----------|-----------------------|
 | id             | INTEGER   | primary key, not null |
 | name             | STRING(100)   | not null, unique |
-| title          | STRING(100| not null |
+| title          | STRING(100) | not null |
 
 ## `cart_items`
 | Column Name    | Data Type | Details               |
@@ -79,6 +79,16 @@
 | returned | BOOLEAN | not null, default=False|
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
+
+* `user_id` references `users`
+* `product_id` references `products`
+
+## `favorites`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | INTEGER   | primary key, not null |
+| user_id             | INTEGER   | not null, foreign key |
+| product_id          | INTEGER | not null, foreign key|
 
 * `user_id` references `users`
 * `product_id` references `products`
